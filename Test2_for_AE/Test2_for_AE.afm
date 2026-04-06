@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata:Metadata xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:metadata="http://www.polarsys.org/kitalpha/ad/metadata/1.0.0" id="_0L8GgDHOEfG39qREwNfWow">
+  <viewpointReferences id="_0Mh8YDHOEfG39qREwNfWow" vpId="org.polarsys.capella.core.viewpoint" version="6.1.0"/>
+  <viewpointReferences id="_1bBIwDHOEfG39qREwNfWow" vpId="com.siemens.eda.aeanalysis" version="1.0.0"/>
+  <viewpointReferences id="_Z1iTIDHREfG39qREwNfWow" vpId="org.polarsys.kitalpha.vp.requirements" version="0.13.1"/>
+  <viewpointReferences id="_aDxjcDHREfG39qREwNfWow" vpId="org.polarsys.capella.vp.requirements" version="0.13.1"/>
+</metadata:Metadata>
